@@ -1,0 +1,1 @@
+package com.rentvideo.service;  import com.rentvideo.model.Rental; import java.util.List;  public interface RentalService {     Rental rentVideo(Long userId, Long videoId);     Rental returnVideo(Long rentalId);     List<Rental> getUserRentals(Long userId);     List<Rental> getActiveUserRentals(Long userId);     List<Rental> getAllRentals(); }
